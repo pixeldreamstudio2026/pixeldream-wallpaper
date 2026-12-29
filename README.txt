@@ -1,11 +1,10 @@
-PixelDream deployment package
+نسخه اصلاح‌شده PixelDream
 
-1. Upload index.html, robots.txt, and sitemap.xml to the root folder of your static website hosting.
-2. Replace YOUR-DOMAIN.example in robots.txt and sitemap.xml with your real domain.
-3. After the site is live, verify ownership in Google Search Console.
-4. Submit https://YOUR-DOMAIN.example/sitemap.xml in Search Console.
+برای جایگزینی فایل‌ها در GitHub:
+1) فایل ZIP را در گوشی استخراج کنید.
+2) در مخزن pixeldream-wallpaper روی Add file و سپس Upload files بزنید.
+3) index.html و 9 فایل SVG کنار آن را انتخاب و بارگذاری کنید.
+4) پایین صفحه Commit changes را بزنید.
+5) چند دقیقه صبر کنید و سایت را دوباره باز کنید.
 
-Important:
-- This is a static demo, not yet published online.
-- Sample photos are loaded from Unsplash URLs. Check the applicable image license and terms before commercial use.
-- Do not publish personal information, private account details, or credentials in a public repository.
+نکته: همه تصاویر به‌صورت فایل SVG داخل همین مخزن هستند و دیگر از Unsplash بارگذاری نمی‌شوند.
