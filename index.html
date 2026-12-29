@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#100b1d"><meta name="description" content="والپیپرهای خاص و رایگان PixelDream">
-<title>PixelDream | والپیپرهای خاص</title>
+<meta name="theme-color" content="#100b1d"><meta name="description" content="والپیپرهای منتخب PixelDream؛ مجموعه رایگان و معرفی عضویت PixelDream Pro.">
+<title>PixelDream | Free Wallpapers & Pro</title>
 <style>
 :root{--bg:#0d0a16;--panel:#171126;--line:#302345;--text:#f7f2ff;--muted:#b7a9ca;--purple:#a879ff}
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 85% 0%,#281644 0,transparent 35%),var(--bg);color:var(--text);font-family:Tahoma,Arial,sans-serif;line-height:1.7}
@@ -13,7 +13,9 @@
 .hero-art{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:24px}.hero-art img{width:100%;height:160px;object-fit:cover;border-radius:18px;border:1px solid #ffffff25}
 .section{padding:25px 0}.chips{display:flex;gap:9px;overflow:auto;padding:10px 0 18px}.chip{white-space:nowrap;border:1px solid var(--line);color:var(--muted);background:#171126;padding:8px 15px;border-radius:30px;cursor:pointer}.chip.active{background:#603c8b;color:white}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:var(--panel);border:1px solid #ffffff15;border-radius:18px;overflow:hidden}.thumb{aspect-ratio:16/10;background:#241833}.thumb img{width:100%;height:100%;object-fit:cover;display:block}.info{padding:12px}.meta{display:flex;justify-content:space-between;align-items:center;gap:8px;color:var(--muted);font-size:12px}.download{background:#302047;color:#e9d8ff;border:1px solid #5b3b7a;border-radius:10px;padding:7px 10px;cursor:pointer}
-.empty{display:none;text-align:center;padding:35px;color:var(--muted)}footer{border-top:1px solid #ffffff14;padding:25px 0;color:var(--muted)}
+.empty{display:none;text-align:center;padding:35px;color:var(--muted)}
+.pro-panel{margin:18px 0 8px;padding:24px;border:1px solid #7650a5;border-radius:22px;background:linear-gradient(125deg,#25163b,#171126 65%,#32194a);display:grid;grid-template-columns:1.5fr 1fr;gap:18px;align-items:center}.pro-panel h2{margin:0 0 8px}.pro-tag{display:inline-block;background:#d7b6ff;color:#241238;padding:4px 10px;border-radius:20px;font-size:12px;font-weight:bold}.pro-list{color:var(--muted);padding-right:20px;margin:10px 0}.pro-cta{border:1px solid #a879ff;background:#a879ff;color:#160d24;padding:12px 16px;border-radius:12px;font-weight:bold;cursor:pointer}.pro-note{font-size:12px;color:#c4b5d5;margin-top:8px}.pro-toast{display:none;margin-top:12px;color:#f0d7ff;font-size:13px}@media(max-width:650px){.pro-panel{grid-template-columns:1fr;padding:18px}}
+footer{border-top:1px solid #ffffff14;padding:25px 0;color:var(--muted)}
 @media(max-width:650px){.grid{grid-template-columns:repeat(2,1fr);gap:10px}.hero-art img{height:110px}.hero{padding-top:30px}.info{padding:9px}.meta{display:block}.download{margin-top:8px}}
 </style></head><body>
 <header><div class="wrap nav"><div class="brand"><span>Pixel</span>Dream</div><div><a class="btn primary" href="#gallery">دیدن تصاویر</a> <button class="btn" id="lang">EN</button></div></div></header>
@@ -22,6 +24,23 @@
 <div class="hero-art"><img src="galaxy.svg" alt="کهکشان"><img src="nature.svg" alt="طبیعت"><img src="night-sky.svg" alt="آسمان شب"></div></section>
 <section class="section" id="categories"><h2>کشف مجموعه‌ها</h2><p class="muted">برای هر سلیقه، یک دنیای تازه</p><div class="chips">
 <button class="chip active" data-cat="all">همه تصاویر</button><button class="chip" data-cat="nature">طبیعت</button><button class="chip" data-cat="space">فضا</button><button class="chip" data-cat="city">شهر</button><button class="chip" data-cat="art">هنری</button></div></section>
+<section class="section" id="pro">
+<div class="pro-panel">
+  <div>
+    <span class="pro-tag">PIXELDREAM PRO</span>
+    <h2>تجربه‌ای فراتر از والپیپر</h2>
+    <p class="lead">عضویت Pro برای دسترسی به مجموعه‌های ویژه، تصاویر با وضوح بالاتر و بسته‌های موضوعی طراحی شده است.</p>
+    <ul class="pro-list"><li>مجموعه‌های اختصاصی و منتخب</li><li>نسخه‌های با وضوح بالا برای موبایل و دسکتاپ</li><li>دسته‌بندی‌ها و بسته‌های تازه</li><li>تجربه بدون تبلیغات مزاحم (در صورت فعال‌شدن تبلیغات)</li></ul>
+  </div>
+  <div>
+    <h3>عضویت Pro</h3>
+    <p class="muted">پرداخت و فعال‌سازی آنلاین هنوز راه‌اندازی نشده است.</p>
+    <button class="pro-cta" id="proBtn" type="button">جزئیات نسخه Pro</button>
+    <div class="pro-note">این بخش فعلاً پیش‌نمایش است؛ هیچ مبلغی دریافت نمی‌شود و عضویتی فعال نخواهد شد.</div>
+    <div class="pro-toast" id="proToast" role="status">نسخه نمایشی است. برای دریافت پول واقعی، ابتدا باید سرویس پرداخت مجاز و بخش سرور امن راه‌اندازی شود.</div>
+  </div>
+</div>
+</section>
 <section class="section" id="gallery"><h2>والپیپرهای محبوب</h2><p class="muted">تصاویر نمونه ساخته‌شده داخل سایت</p><div class="grid" id="grid">
 <article class="card" data-cat="space" data-key="کهکشان رنگ‌ها space"><div class="thumb"><img loading="lazy" src="galaxy.svg" alt="کهکشان رنگ‌ها"></div><div class="info"><strong>کهکشان رنگ‌ها</strong><div class="meta"><span>SPACE · 16:10</span><button class="download" data-file="galaxy.svg">دریافت تصویر</button></div></div></article><article class="card" data-cat="nature" data-key="آرامش در طبیعت nature"><div class="thumb"><img loading="lazy" src="nature.svg" alt="آرامش در طبیعت"></div><div class="info"><strong>آرامش در طبیعت</strong><div class="meta"><span>NATURE · 16:10</span><button class="download" data-file="nature.svg">دریافت تصویر</button></div></div></article><article class="card" data-cat="city" data-key="شب‌های بی‌انتها city"><div class="thumb"><img loading="lazy" src="night-sky.svg" alt="شب‌های بی‌انتها"></div><div class="info"><strong>شب‌های بی‌انتها</strong><div class="meta"><span>NIGHT · 16:10</span><button class="download" data-file="night-sky.svg">دریافت تصویر</button></div></div></article><article class="card" data-cat="art" data-key="فرم‌های انتزاعی art"><div class="thumb"><img loading="lazy" src="abstract.svg" alt="فرم‌های انتزاعی"></div><div class="info"><strong>فرم‌های انتزاعی</strong><div class="meta"><span>ART · 16:10</span><button class="download" data-file="abstract.svg">دریافت تصویر</button></div></div></article><article class="card" data-cat="nature" data-key="آبی بی‌کران nature"><div class="thumb"><img loading="lazy" src="ocean.svg" alt="آبی بی‌کران"></div><div class="info"><strong>آبی بی‌کران</strong><div class="meta"><span>OCEAN · 16:10</span><button class="download" data-file="ocean.svg">دریافت تصویر</button></div></div></article><article class="card" data-cat="city" data-key="غروب شهر city"><div class="thumb"><img loading="lazy" src="sunset.svg" alt="غروب شهر"></div><div class="info"><strong>غروب شهر</strong><div class="meta"><span>CITY · 16:10</span><button class="download" data-file="sunset.svg">دریافت تصویر</button></div></div></article><article class="card" data-cat="space" data-key="شفق قطبی space"><div class="thumb"><img loading="lazy" src="aurora.svg" alt="شفق قطبی"></div><div class="info"><strong>شفق قطبی</strong><div class="meta"><span>AURORA · 16:10</span><button class="download" data-file="aurora.svg">دریافت تصویر</button></div></div></article><article class="card" data-cat="nature" data-key="دنیای آبی nature"><div class="thumb"><img loading="lazy" src="blue-world.svg" alt="دنیای آبی"></div><div class="info"><strong>دنیای آبی</strong><div class="meta"><span>BLUE · 16:10</span><button class="download" data-file="blue-world.svg">دریافت تصویر</button></div></div></article><article class="card" data-cat="art" data-key="رویای بنفش art"><div class="thumb"><img loading="lazy" src="dream.svg" alt="رویای بنفش"></div><div class="info"><strong>رویای بنفش</strong><div class="meta"><span>DREAM · 16:10</span><button class="download" data-file="dream.svg">دریافت تصویر</button></div></div></article></div><div class="empty" id="empty">تصویری با این جستجو پیدا نشد.</div></section></main>
 <footer><div class="wrap">© PixelDream — تصاویر گرافیکی نمونه برای نمایش عملکرد سایت.</div></footer>
@@ -30,6 +49,7 @@ const cards=[...document.querySelectorAll('.card')], chips=[...document.querySel
 function filter(){let q=search.value.trim().toLowerCase(),n=0;cards.forEach(c=>{let ok=(cat==='all'||c.dataset.cat===cat)&&(!q||c.dataset.key.toLowerCase().includes(q));c.style.display=ok?'':'none';if(ok)n++});document.getElementById('empty').style.display=n?'none':'block'}
 chips.forEach(b=>b.addEventListener('click',()=>{chips.forEach(x=>x.classList.remove('active'));b.classList.add('active');cat=b.dataset.cat;filter()}));
 document.getElementById('searchBtn').addEventListener('click',filter);search.addEventListener('input',filter);
+document.getElementById('proBtn').addEventListener('click',()=>{document.getElementById('proToast').style.display='block'});
 document.querySelectorAll('.download').forEach(b=>b.addEventListener('click',()=>{let a=document.createElement('a');a.href=b.dataset.file;a.download=b.dataset.file.split('/').pop();document.body.appendChild(a);a.click();a.remove()}));
 let english=false;
 document.getElementById('lang').addEventListener('click',()=>{
@@ -44,6 +64,12 @@ document.getElementById('lang').addEventListener('click',()=>{
  const hs=[...document.querySelectorAll('h2')];hs[0].textContent=english?'Explore collections':'کشف مجموعه‌ها';hs[1].textContent=english?'Featured wallpapers':'والپیپرهای محبوب';
  document.querySelector('#categories .muted').textContent=english?'A new world for every mood':'برای هر سلیقه، یک دنیای تازه';
  document.querySelector('#gallery .muted').textContent=english?'Original wallpapers included with this website':'تصاویر نمونه ساخته‌شده داخل سایت';
+ document.querySelector('#pro h2').textContent=english?'Go beyond wallpapers':'تجربه‌ای فراتر از والپیپر';
+ document.querySelector('#pro .lead').textContent=english?'Pro membership is planned for exclusive collections, higher-resolution images and themed packs.':'عضویت Pro برای دسترسی به مجموعه‌های ویژه، تصاویر با وضوح بالاتر و بسته‌های موضوعی طراحی شده است.';
+ document.querySelector('#pro h3').textContent=english?'Pro membership':'عضویت Pro';
+ document.getElementById('proBtn').textContent=english?'Pro details':'جزئیات نسخه Pro';
+ document.querySelector('#pro .pro-note').textContent=english?'Preview only. No payment is collected and no membership is activated.':'این بخش فعلاً پیش‌نمایش است؛ هیچ مبلغی دریافت نمی‌شود و عضویتی فعال نخواهد شد.';
+ document.getElementById('proToast').textContent=english?'Demo only. Real payments require an authorized payment provider and a secure backend.':'نسخه نمایشی است. برای دریافت پول واقعی، ابتدا باید سرویس پرداخت مجاز و بخش سرور امن راه‌اندازی شود.';
  const chipNames=english?['All wallpapers','Nature','Space','City','Art']:['همه تصاویر','طبیعت','فضا','شهر','هنری'];
  chips.forEach((b,i)=>b.textContent=chipNames[i]);
  const titles=english?['Galaxy colors','Peace in nature','Endless nights','Abstract forms','Endless blue','City sunset','Aurora','Blue world','Purple dream']:['کهکشان رنگ‌ها','آرامش در طبیعت','شب‌های بی‌انتها','فرم‌های انتزاعی','آبی بی‌کران','غروب شهر','شفق قطبی','دنیای آبی','رویای بنفش'];
